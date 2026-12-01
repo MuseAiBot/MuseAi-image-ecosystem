@@ -1,3 +1,5 @@
+![MuseAi](docs/header.png)
+
 # Muse AI Image Ecosystem
 
 ![Status](https://img.shields.io/badge/Status-v2.6.0-brightgreen?style=for-the-badge)
