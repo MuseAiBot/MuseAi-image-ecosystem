@@ -1,3 +1,13 @@
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-image-ecosystem&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-image-ecosystem banner" />
+# MuseAi-image-ecosystem
+> Muse AI Image Ecosystem - a real working image generation workflow space, satellite grid, pipeline rooms, Gallery Vault.
+![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
+![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
+![FedPromptly](https://img.shields.io/badge/FedPromptly-fedpromptly.com-ff7a59?style=flat-square)
+</div>
+---
+
 ![MuseAi](docs/header.png)
 
 # Muse AI Image Ecosystem
