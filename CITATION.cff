@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+type: software
+title: MuseAi-image-ecosystem
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Muse AI Image Ecosystem - a real working image generation workflow space, satellite grid, pipeline rooms, Gallery Vault."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/MuseAi-image-ecosystem"
+url: "https://museaibot.github.io/MuseAi-image-ecosystem/"
+license: MIT
+keywords:
+  - image
+  - ecosystem
+  - muse-ai
+  - museaibot
